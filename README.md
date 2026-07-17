@@ -17,7 +17,7 @@ You can check versions on your computer using:
 ## Installation
 
 Clone repository:
-`git clone`
+`git clone https://github.com/lavrinenko1/game-project.git`
 
 Navigate to the project folder:
 `cd game-project`
