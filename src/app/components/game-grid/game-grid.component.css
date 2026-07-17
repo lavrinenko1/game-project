@@ -1,0 +1,44 @@
+.game-board {
+  width: 95%;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 4px;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 0 auto;
+  height: auto;
+}
+
+.cell {
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #2563eb;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+}
+
+.cell:disabled {
+  cursor: not-allowed;
+}
+
+.active {
+  background-color: yellow;
+}
+
+.success {
+  background-color: green;
+}
+
+.fail {
+  background-color: red;
+}
+
+.disabled {
+  background-color: grey;
+}
+
+.default {
+  background-color: #2563eb;
+}

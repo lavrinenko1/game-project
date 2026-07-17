@@ -1,27 +1,36 @@
-# GameProject
+# Game
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.2.11.
+## Requirements
 
-## Development server
+Before running the application, need to have:
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Node.js 18 or later
+- npm
+- Angular CLI 15
 
-## Code scaffolding
+You can check versions on your computer using:
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- `node -v`
+- `npm -v`
+- `ng version`
 
-## Build
+## Installation
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Clone repository:
+`git clone`
 
-## Running unit tests
+Navigate to the project folder:
+`cd game-project`
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Install the project dependencies:
+`npm install`
 
-## Running end-to-end tests
+## Run Application
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+Start dev server:
+`ng serve`
 
-## Further help
+Open your browser and navigate to:
+`http://localhost:4200/`
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+The application will automatically reload if you change any of the source files

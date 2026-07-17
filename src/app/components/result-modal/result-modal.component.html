@@ -1,0 +1,11 @@
+<div *ngIf="state$ |async as state">
+  <div class="modal-container" *ngIf="state.winner !== null">
+    <div class="modal">
+      <h2>Game over</h2>
+      <p>{{ state.winner === playersListEnum.Player ? 'Player won!' : 'Computer won!' }}</p>
+      <p>Player {{ state.playerScore }} : {{ state.computerScore }} Computer</p>
+      <button (click)="startGame()">Play again</button>
+    </div>
+  </div>
+</div>
+

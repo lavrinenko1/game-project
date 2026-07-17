@@ -1,0 +1,8 @@
+<div class="score-display" *ngIf="state$ | async as state">
+  <h2>Player vs. Computer</h2>
+  <div class="score-container">
+    <div class="score-item">Player: {{ state.playerScore }}</div>
+    <div class="score-item">Computer: {{ state.computerScore }}</div>
+  </div>
+</div>
+

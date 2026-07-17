@@ -1,0 +1,8 @@
+<div class="game-controls" *ngIf="state$ | async as state">
+  <button class="start-button" (click)="startGame()">Start game</button>
+  <label class="delay-field">
+    <span>Time(ms): </span>
+    <input class="delay" type="text" [value]="state.time" readonly>
+  </label>
+</div>
+

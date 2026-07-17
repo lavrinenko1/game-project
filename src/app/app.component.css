@@ -1,0 +1,17 @@
+.application {
+  height: 98vh;
+  padding: 5px 10px;
+  box-sizing: border-box;
+}
+
+.game-container {
+  width: 100%;
+  max-width: 500px;
+  max-height: 98vh;
+  background-color: #e1ebe6;
+  margin: 0 auto;
+  color: white;
+  overflow: hidden;
+  border-radius: 10px;
+  box-sizing: border-box;
+}

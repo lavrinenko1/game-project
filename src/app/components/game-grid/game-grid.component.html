@@ -1,0 +1,11 @@
+<div class="game-board" *ngIf="state$ | async as state">
+  <button
+    *ngFor="let cell of state.grid; trackBy: trackByCellId"
+    class="cell"
+    [ngClass]="cell.state"
+    [disabled]="!state.isActive || !!state.winner || cell.state === 'disabled'"
+    (click)="clickCell(cell)"
+  >
+  </button>
+</div>
+
